@@ -6,7 +6,6 @@ This repository contains two main applications designed to run in a Linux enviro
 
 - **[RestApiApp](./RestApiApp/README.md)**: REST API application for product management using Minimal APIs.
 - **[WebSocketApp](./WebSocketApp/README.md)**: WebSocket Server (Echo Server) application.
-- **[Assignment Report](./ASSIGNMENT_REPORT.md)**: Final synthesis of the project for submission.
 
 ---
 
