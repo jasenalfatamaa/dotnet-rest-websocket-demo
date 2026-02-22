@@ -1,0 +1,46 @@
+@RestApiApp_HostAddress = http://localhost:5000
+
+### Get all products
+GET {{RestApiApp_HostAddress}}/products
+Accept: application/json
+
+###
+
+### Create a new product
+POST {{RestApiApp_HostAddress}}/products
+Content-Type: application/json
+
+{
+    "name": "Tablet",
+    "price": 450.50,
+    "stock": 20
+}
+
+###
+
+### Get product by ID (using ID 4 from the POST above)
+GET {{RestApiApp_HostAddress}}/products/4
+Accept: application/json
+
+###
+
+### Update a product
+PUT {{RestApiApp_HostAddress}}/products/4
+Content-Type: application/json
+
+{
+    "name": "Upgraded Tablet",
+    "price": 499.99,
+    "stock": 15
+}
+
+###
+
+### Delete a product
+DELETE {{RestApiApp_HostAddress}}/products/4
+
+###
+
+### Verify deletion (should return 404)
+GET {{RestApiApp_HostAddress}}/products/4
+Accept: application/json
